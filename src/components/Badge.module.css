@@ -1,0 +1,38 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.pending {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.reviewing {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+.approved {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.rejected {
+  background: var(--danger-bg);
+  color: var(--danger);
+}

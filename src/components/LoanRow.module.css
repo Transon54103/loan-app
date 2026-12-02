@@ -1,0 +1,58 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 18px;
+  border-top: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
+}
+
+.row:hover {
+  background: var(--surface-2);
+}
+
+.who {
+  min-width: 0;
+  flex: 1 1 160px;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.id {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.amount {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.when {
+  color: var(--muted);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  min-width: 72px;
+  text-align: right;
+}
+
+.chevron {
+  color: var(--muted);
+  flex: none;
+}
+
+@media (max-width: 600px) {
+  .when {
+    display: none;
+  }
+}

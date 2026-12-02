@@ -1,0 +1,30 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 4px;
+}
+
+.head h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.head a {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.head a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,40 @@
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-left: 3px solid var(--tile-accent, var(--accent));
+}
+
+.iconWrap {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--tile-accent) 16%, transparent);
+  color: var(--tile-accent);
+}
+
+.iconWrap svg {
+  width: 16px;
+  height: 16px;
+}
+
+.num {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 600;
+}
